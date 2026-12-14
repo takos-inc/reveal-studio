@@ -1,0 +1,21 @@
+{
+  "name": "reveal-studio",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Self-contained Markdown Slide Deck Studio with live Reveal.js preview, offline themes, fullscreen presenter, and HTML export.",
+  "license": "MIT",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "highlight.js": "11.12.0",
+    "marked": "18.4.1",
+    "reveal.js": "6.0.2"
+  },
+  "devDependencies": {
+    "vite": "8.4.2"
+  }
+}

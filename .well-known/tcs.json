@@ -1,0 +1,30 @@
+{
+  "schemaVersion": "tcs.repo/v1",
+  "id": "reveal-studio",
+  "modulePath": "deploy/takoform-edge-v1",
+  "kind": "worker",
+  "surface": "service",
+  "provider": "edge",
+  "category": "productivity",
+  "tags": [
+    "productivity",
+    "presentation",
+    "slides",
+    "markdown",
+    "revealjs"
+  ],
+  "suggestedName": "reveal-studio",
+  "name": {
+    "ja": "Reveal Studio",
+    "en": "Reveal Studio"
+  },
+  "description": {
+    "ja": "Markdown でスライドを作成し、Reveal.js のライブプレビュー・スピーカーノート・フルスクリーン発表・単一 HTML 書き出しまでブラウザ内で完結できるプレゼンテーションスタジオです。",
+    "en": "A self-contained Markdown slide deck editor powered by Reveal.js with live slide preview, speaker notes, offline themes, fullscreen presenter mode, and standalone HTML export."
+  },
+  "badge": {
+    "ja": "すぐ使える",
+    "en": "Ready"
+  },
+  "iconUrl": "icon.svg"
+}

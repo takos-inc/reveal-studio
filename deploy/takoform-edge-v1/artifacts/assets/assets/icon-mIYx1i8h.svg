@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#18181b"/>
+      <stop offset="100%" stop-color="#27272a"/>
+    </linearGradient>
+    <linearGradient id="flame" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fbbf24"/>
+      <stop offset="100%" stop-color="#f97316"/>
+    </linearGradient>
+  </defs>
+  <rect x="8" y="8" width="240" height="240" rx="52" fill="url(#bg)"/>
+  <rect x="12" y="12" width="232" height="232" rx="48" fill="none" stroke="#3f3f46" stroke-width="4"/>
+  <!-- Stacked slide back card -->
+  <rect x="46" y="48" width="164" height="114" rx="14" fill="#27272a" stroke="#52525b" stroke-width="3"/>
+  <!-- Active slide front card -->
+  <rect x="34" y="64" width="188" height="122" rx="16" fill="#09090b" stroke="url(#flame)" stroke-width="4"/>
+  <!-- Slide content placeholders -->
+  <rect x="52" y="84" width="84" height="12" rx="6" fill="#f4f4f5"/>
+  <rect x="52" y="106" width="64" height="8" rx="4" fill="#71717a"/>
+  <rect x="52" y="122" width="54" height="8" rx="4" fill="#52525b"/>
+  <!-- Play / present badge -->
+  <circle cx="176" cy="126" r="26" fill="url(#flame)"/>
+  <polygon points="169,114 191,126 169,138" fill="#18181b"/>
+  <!-- Slide progress bar -->
+  <rect x="48" y="168" width="160" height="6" rx="3" fill="#27272a"/>
+  <rect x="48" y="168" width="96" height="6" rx="3" fill="url(#flame)"/>
+  <!-- Bottom indicator dots -->
+  <circle cx="106" cy="208" r="5" fill="#fbbf24"/>
+  <circle cx="128" cy="208" r="5" fill="#52525b"/>
+  <circle cx="150" cy="208" r="5" fill="#52525b"/>
+</svg>

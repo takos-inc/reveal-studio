@@ -1,0 +1,211 @@
+/* Offline Reveal.js deck themes — pure system fonts, zero external CDN imports */
+:root {
+  --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, "Helvetica Neue", Arial, sans-serif;
+  --font-serif: Georgia, Cambria, "Times New Roman", Times, serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+}
+
+.reveal-stage[data-deck-theme="black"] {
+  --r-background-color: #111318;
+  --r-main-font: var(--font-sans);
+  --r-main-font-size: 32px;
+  --r-main-color: #f4f4f5;
+  --r-heading-font: var(--font-sans);
+  --r-heading-color: #ffffff;
+  --r-heading-text-transform: none;
+  --r-link-color: #fbbf24;
+  --r-link-color-hover: #fcd34d;
+  --r-selection-background-color: rgba(251, 191, 36, 0.35);
+  --r-code-bg: #1e222a;
+  --r-quote-border: #fbbf24;
+}
+
+.reveal-stage[data-deck-theme="white"] {
+  --r-background-color: #ffffff;
+  --r-main-font: var(--font-sans);
+  --r-main-font-size: 32px;
+  --r-main-color: #1e293b;
+  --r-heading-font: var(--font-sans);
+  --r-heading-color: #0f172a;
+  --r-heading-text-transform: none;
+  --r-link-color: #0284c7;
+  --r-link-color-hover: #0369a1;
+  --r-selection-background-color: rgba(2, 132, 199, 0.2);
+  --r-code-bg: #f1f5f9;
+  --r-quote-border: #0284c7;
+}
+
+.reveal-stage[data-deck-theme="night"] {
+  --r-background-color: #0b1120;
+  --r-main-font: var(--font-sans);
+  --r-main-font-size: 32px;
+  --r-main-color: #e2e8f0;
+  --r-heading-font: var(--font-sans);
+  --r-heading-color: #f8fafc;
+  --r-heading-text-transform: none;
+  --r-link-color: #38bdf8;
+  --r-link-color-hover: #7dd3fc;
+  --r-selection-background-color: rgba(56, 189, 248, 0.3);
+  --r-code-bg: #172033;
+  --r-quote-border: #38bdf8;
+}
+
+.reveal-stage[data-deck-theme="dracula"] {
+  --r-background-color: #282a36;
+  --r-main-font: var(--font-sans);
+  --r-main-font-size: 32px;
+  --r-main-color: #f8f8f2;
+  --r-heading-font: var(--font-sans);
+  --r-heading-color: #bd93f9;
+  --r-heading-text-transform: none;
+  --r-link-color: #ff79c6;
+  --r-link-color-hover: #ff92d0;
+  --r-selection-background-color: rgba(189, 147, 249, 0.35);
+  --r-code-bg: #1e1f29;
+  --r-quote-border: #50fa7b;
+}
+
+.reveal-stage[data-deck-theme="solarized"] {
+  --r-background-color: #fdf6e3;
+  --r-main-font: var(--font-sans);
+  --r-main-font-size: 32px;
+  --r-main-color: #586e75;
+  --r-heading-font: var(--font-sans);
+  --r-heading-color: #073642;
+  --r-heading-text-transform: none;
+  --r-link-color: #268bd2;
+  --r-link-color-hover: #2aa198;
+  --r-selection-background-color: rgba(38, 139, 210, 0.25);
+  --r-code-bg: #eee8d5;
+  --r-quote-border: #b58900;
+}
+
+.reveal-stage[data-deck-theme="serif"] {
+  --r-background-color: #f7f4ee;
+  --r-main-font: var(--font-serif);
+  --r-main-font-size: 32px;
+  --r-main-color: #2c2a27;
+  --r-heading-font: var(--font-serif);
+  --r-heading-color: #161412;
+  --r-heading-text-transform: none;
+  --r-link-color: #9a3412;
+  --r-link-color-hover: #c2410c;
+  --r-selection-background-color: rgba(154, 52, 18, 0.2);
+  --r-code-bg: #eae4d8;
+  --r-quote-border: #9a3412;
+}
+
+.reveal-stage .reveal {
+  font-family: var(--r-main-font);
+  font-size: var(--r-main-font-size);
+  color: var(--r-main-color);
+  background: var(--r-background-color);
+}
+
+.reveal-stage .reveal h1,
+.reveal-stage .reveal h2,
+.reveal-stage .reveal h3,
+.reveal-stage .reveal h4 {
+  font-family: var(--r-heading-font);
+  color: var(--r-heading-color);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  line-height: 1.2;
+  margin-bottom: 0.55em;
+}
+
+.reveal-stage .reveal h1 { font-size: 2.1em; }
+.reveal-stage .reveal h2 { font-size: 1.45em; }
+.reveal-stage .reveal h3 { font-size: 1.15em; opacity: 0.9; }
+
+.reveal-stage .reveal p,
+.reveal-stage .reveal li {
+  line-height: 1.5;
+}
+
+.reveal-stage .reveal ul,
+.reveal-stage .reveal ol {
+  text-align: left;
+  display: inline-block;
+  margin: 0.4em auto;
+}
+
+.reveal-stage .reveal li {
+  margin: 0.25em 0;
+}
+
+.reveal-stage .reveal a {
+  color: var(--r-link-color);
+}
+
+.reveal-stage .reveal a:hover {
+  color: var(--r-link-color-hover);
+}
+
+.reveal-stage .reveal blockquote {
+  width: 82%;
+  margin: 0.8em auto;
+  padding: 0.55em 1em;
+  border-left: 5px solid var(--r-quote-border);
+  background: var(--r-code-bg);
+  text-align: left;
+  font-style: italic;
+  border-radius: 0 8px 8px 0;
+}
+
+.reveal-stage .reveal pre {
+  width: 90%;
+  margin: 0.7em auto;
+  font-size: 0.56em;
+  line-height: 1.45;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+}
+
+.reveal-stage .reveal pre code {
+  font-family: var(--font-mono);
+  padding: 16px 20px;
+  max-height: 440px;
+  display: block;
+  overflow: auto;
+  text-align: left;
+}
+
+.reveal-stage .reveal :not(pre) > code {
+  font-family: var(--font-mono);
+  font-size: 0.84em;
+  padding: 0.1em 0.35em;
+  border-radius: 5px;
+  background: var(--r-code-bg);
+}
+
+.reveal-stage .reveal table {
+  margin: 0.6em auto;
+  border-collapse: collapse;
+  font-size: 0.78em;
+}
+
+.reveal-stage .reveal table th,
+.reveal-stage .reveal table td {
+  padding: 0.35em 0.75em;
+  border-bottom: 1px solid rgba(148, 163, 184, 0.35);
+  text-align: left;
+}
+
+.reveal-stage .reveal .controls {
+  color: var(--r-link-color);
+}
+
+.reveal-stage .reveal .progress {
+  color: var(--r-link-color);
+  height: 4px;
+}
+
+.reveal-stage .reveal .slide-number {
+  background: rgba(0, 0, 0, 0.45);
+  color: #f8fafc;
+  font-size: 13px;
+  padding: 3px 8px;
+  border-radius: 6px;
+}
